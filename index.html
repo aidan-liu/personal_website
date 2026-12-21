@@ -21,30 +21,69 @@
       gtag("js", new Date());
       gtag("config", "G-E8DSGK3S04");
     </script>
+    <script src="js/site.js" defer></script>
   </head>
   <body>
-    <main class="landing">
-      <header class="landing-header">
-        <div class="landing-identity">
-          <h1>Aidan Liu</h1>
-          <p>Software Engineer</p>
+    <main class="site-views">
+      <div class="landing site-view" id="home" tabindex="-1">
+        <header class="landing-header">
+          <div class="landing-identity">
+            <h1>Aidan Liu</h1>
+            <p>Software Engineer</p>
+          </div>
+          <div class="landing-social">
+            <a href="https://www.linkedin.com/in/aidan-liu-ut/" aria-label="LinkedIn"><svg aria-hidden="true" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" height="24" width="24" xmlns="http://www.w3.org/2000/svg" ><path d="M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zM349.3 793.7H230.6V411.9h118.7v381.8zm-59.3-434a68.8 68.8 0 1 1 68.8-68.8c-.1 38-30.9 68.8-68.8 68.8zm503.7 434H675.1V608c0-44.3-.8-101.2-61.7-101.2-61.7 0-71.2 48.2-71.2 98v188.9H423.7V411.9h113.8v52.2h1.6c15.8-30 54.5-61.7 112.3-61.7 120.2 0 142.3 79.1 142.3 181.9v209.4z" ></path></svg ></a>
+          </div>
+        </header>
+        <ul class="employers" aria-label="Employers">
+          <li><a href="https://about.google/">Google</a></li>
+          <li><a href="https://www.mercor.com/">Mercor</a></li>
+          <li><a href="https://trytruli.com/">Truli</a></li>
+          <li><a href="https://www.uber.com/us/en/earn/ai-solutions/">Uber AI</a></li>
+          <li><a href="https://www.utexas.edu/research">UT Austin Labs</a></li>
+          <li><a href="https://docs.daemo.ai/">Daemo AI</a></li>
+          <li><a href="https://www.cytrence.com/">Cytrence</a></li>
+        </ul>
+        <footer class="landing-footer">
+          <a class="view-link" href="#projects">
+            Projects <span aria-hidden="true">↓</span>
+          </a>
+          <p class="design-credit">
+            inspired by <a href="https://www.krasner.design/"><strong>Zach Krasner design</strong></a>
+          </p>
+        </footer>
+      </div>
+      <section class="site-view" id="projects" aria-labelledby="projects-heading" tabindex="-1">
+        <header class="projects-header">
+          <a class="view-link" href="#home">
+            Home <span aria-hidden="true">↑</span>
+          </a>
+        </header>
+        <div class="project-gallery">
+          <h2 id="projects-heading">Projects</h2>
+          <noscript><p>Enable JavaScript to browse the project gallery.</p></noscript>
+          <div class="project-picker" role="group" aria-label="Choose a project">
+              <button type="button" class="tab-button" data-project="cytrence-vlm" aria-controls="project-detail" aria-pressed="true">Cytrence VLM</button>
+              <button type="button" class="tab-button" data-project="codeassist" aria-controls="project-detail" aria-pressed="false">UT Code Assist</button>
+              <button type="button" class="tab-button" data-project="quorum" aria-controls="project-detail" aria-pressed="false">Quorum</button>
+              <button type="button" class="tab-button" data-project="dumb" aria-controls="project-detail" aria-pressed="false">Dumb</button>
+              <button type="button" class="tab-button" data-project="hypno-ui" aria-controls="project-detail" aria-pressed="false">hypnoUI</button>
+              <button type="button" class="tab-button" data-project="riot-ml" aria-controls="project-detail" aria-pressed="false">Riot ML Model</button>
+              <button type="button" class="tab-button" data-project="monke" aria-controls="project-detail" aria-pressed="false">Monke</button>
+              <button type="button" class="tab-button" data-project="arcado" aria-controls="project-detail" aria-pressed="false">Schooled</button>
+              <button type="button" class="tab-button" data-project="beta-climbs" aria-controls="project-detail" aria-pressed="false">Beta Climbs</button>
+              <button type="button" class="tab-button" data-project="king-domino" aria-controls="project-detail" aria-pressed="false">King Domino</button>
+          </div>
+          <article id="project-detail">
+            <h3 id="project-title" aria-live="polite"></h3>
+            <p id="project-summary"></p>
+            <div id="project-images"></div>
+            <div id="project-description"></div>
+            <div id="project-links"></div>
+            <ul id="project-tech"></ul>
+          </article>
         </div>
-        <div class="landing-social">
-          <a href="https://www.linkedin.com/in/aidan-liu-ut/" aria-label="LinkedIn"><svg aria-hidden="true" stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" height="24" width="24" xmlns="http://www.w3.org/2000/svg" ><path d="M880 112H144c-17.7 0-32 14.3-32 32v736c0 17.7 14.3 32 32 32h736c17.7 0 32-14.3 32-32V144c0-17.7-14.3-32-32-32zM349.3 793.7H230.6V411.9h118.7v381.8zm-59.3-434a68.8 68.8 0 1 1 68.8-68.8c-.1 38-30.9 68.8-68.8 68.8zm503.7 434H675.1V608c0-44.3-.8-101.2-61.7-101.2-61.7 0-71.2 48.2-71.2 98v188.9H423.7V411.9h113.8v52.2h1.6c15.8-30 54.5-61.7 112.3-61.7 120.2 0 142.3 79.1 142.3 181.9v209.4z" ></path></svg ></a>
-        </div>
-      </header>
-      <ul class="employers" aria-label="Employers">
-        <li><a href="https://about.google/">Google</a></li>
-        <li><a href="https://www.mercor.com/">Mercor</a></li>
-        <li><a href="https://trytruli.com/">Truli</a></li>
-        <li><a href="https://www.uber.com/us/en/earn/ai-solutions/">Uber AI</a></li>
-        <li><a href="https://www.utexas.edu/research">UT Austin Labs</a></li>
-        <li><a href="https://docs.daemo.ai/">Daemo AI</a></li>
-        <li><a href="https://www.cytrence.com/">Cytrence</a></li>
-      </ul>
-      <footer class="design-credit">
-        inspired by <a href="https://www.krasner.design/"><strong>Zach Krasner design</strong></a>
-      </footer>
+      </section>
     </main>
   </body>
 </html>
