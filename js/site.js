@@ -34,6 +34,10 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("hashchange", () => showView(currentView(), true));
 
   const projects = {
+    "google-otp-card": {
+      title: "Google OTP Card",
+      summary: "At Google, I worked on a card that displays a one-time passcode and lets users copy it with a “Copy code” button.",
+    },
     "cytrence-vlm": {
       title: "Cytrence VLM",
       summary: "Vision-language pipeline powering UI automation at Cytrence.",
@@ -648,15 +652,10 @@ document.addEventListener("DOMContentLoaded", () => {
       if (el) {
         imagesEl.appendChild(el);
       }
-    } else {
-      const placeholder = document.createElement("div");
-      placeholder.className = "image-placeholder";
-      placeholder.textContent = "Preview coming soon";
-      imagesEl.appendChild(placeholder);
     }
   };
 
-  let activeProject = "cytrence-vlm";
+  let activeProject = tabs[0]?.dataset.project;
   renderProject(activeProject);
 
   tabs.forEach((tab) => {

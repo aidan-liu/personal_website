@@ -6,7 +6,7 @@
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&amp;family=Geist:wght@300;400;600;700&amp;display=swap" />
     <link rel="stylesheet" href="site.css" />
     <title>Aidan Liu · Software Engineer</title>
     <script
@@ -62,8 +62,10 @@
         <div class="project-gallery">
           <h2 id="projects-heading">Projects</h2>
           <noscript><p>Enable JavaScript to browse the project gallery.</p></noscript>
-          <div class="project-picker" role="group" aria-label="Choose a project">
-              <button type="button" class="tab-button" data-project="cytrence-vlm" aria-controls="project-detail" aria-pressed="true">Cytrence VLM</button>
+          <div class="project-menu">
+            <div class="project-picker" role="group" aria-label="Choose a project">
+              <button type="button" class="tab-button" data-project="google-otp-card" aria-controls="project-detail" aria-pressed="true">Google OTP Card</button>
+              <button type="button" class="tab-button" data-project="cytrence-vlm" aria-controls="project-detail" aria-pressed="false">Cytrence VLM</button>
               <button type="button" class="tab-button" data-project="codeassist" aria-controls="project-detail" aria-pressed="false">UT Code Assist</button>
               <button type="button" class="tab-button" data-project="quorum" aria-controls="project-detail" aria-pressed="false">Quorum</button>
               <button type="button" class="tab-button" data-project="dumb" aria-controls="project-detail" aria-pressed="false">Dumb</button>
@@ -73,15 +75,18 @@
               <button type="button" class="tab-button" data-project="arcado" aria-controls="project-detail" aria-pressed="false">Schooled</button>
               <button type="button" class="tab-button" data-project="beta-climbs" aria-controls="project-detail" aria-pressed="false">Beta Climbs</button>
               <button type="button" class="tab-button" data-project="king-domino" aria-controls="project-detail" aria-pressed="false">King Domino</button>
+            </div>
+            <article id="project-detail">
+              <div class="project-copy">
+                <h3 id="project-title" aria-live="polite"></h3>
+                <p id="project-summary"></p>
+                <div id="project-description"></div>
+                <div id="project-links"></div>
+                <ul id="project-tech"></ul>
+              </div>
+              <div id="project-images"></div>
+            </article>
           </div>
-          <article id="project-detail">
-            <h3 id="project-title" aria-live="polite"></h3>
-            <p id="project-summary"></p>
-            <div id="project-images"></div>
-            <div id="project-description"></div>
-            <div id="project-links"></div>
-            <ul id="project-tech"></ul>
-          </article>
         </div>
       </section>
     </main>
